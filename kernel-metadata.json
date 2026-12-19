@@ -1,0 +1,20 @@
+{
+  "id": "jalo1234/autodrama-ltx-runner",
+  "title": "autodrama-ltx-runner",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": true,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": true,
+  "dataset_sources": [
+    "jalo1234/ltx25-weights"
+  ],
+  "kernel_sources": [
+    "jalo1234/flux-3-klein-unlimited"
+  ],
+  "competition_sources": [],
+  "model_sources": [],
+  "machine_shape": "NvidiaTeslaT4"
+}

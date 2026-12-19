@@ -1,5 +1,6 @@
 streamlit>=1.40
-kaggle>=1.7
+kaggle>=1.8
+six>=1.16
 google-genai>=1.0
 pydantic>=2.0
 Pillow>=10.0

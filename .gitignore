@@ -1,0 +1,18 @@
+# Secrets & credentials
+.streamlit/secrets.toml
+.env
+kaggle.json
+
+# Python / local tooling
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Temporary / generated outputs
+autodrama_*/
+.autodrama_runs/
+logs/
+*.mp4
+*.srt
+*.log
